@@ -1,2 +1,2 @@
-# roSREMo.github.io
-roSREMo project
+# roSTEMo.github.io
+roSTEMo project
